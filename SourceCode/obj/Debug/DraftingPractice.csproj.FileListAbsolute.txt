@@ -1,0 +1,17 @@
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\DraftingPractice.dll
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\DraftingPractice.pdb
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.dll
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.Guide.dll
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.UF.dll
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.Utilities.dll
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpenUI.dll
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.xml
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.Guide.xml
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.UF.xml
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpen.Utilities.xml
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\bin\Debug\NXOpenUI.xml
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\obj\Debug\DraftingPractice.csproj.AssemblyReference.cache
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\obj\Debug\DraftingPractice.csproj.CoreCompileInputs.cache
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\obj\Debug\Drafting.FE0E2060.Up2Date
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\obj\Debug\DraftingPractice.dll
+C:\Users\arunk\source\repos\DraftingPractice\SourceCode\obj\Debug\DraftingPractice.pdb

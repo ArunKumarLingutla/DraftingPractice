@@ -1,9 +1,11 @@
 ﻿using NXOpen;
+using NXOpen.Annotations;
+using NXOpen.Drawings;
 using System;
 
-namespace NXOpenSetUPCSharp
+namespace DraftingPractice
 {
-    public class NXOpenSetUPCsharp
+    public class DraftingPractice
     {
         //class members
         private static NXOpen.Session theSession = null;
@@ -22,7 +24,28 @@ namespace NXOpenSetUPCSharp
                 ProjectSetUp.InitializeTool();
 
                 //Write your code here
+                DrawingSheet drawingSheet1= DraftingUtilities.CreateDrafting("Sheet1Added");
+                DrawingSheet drawingSheet2=DraftingUtilities.CreateDrafting("Sheet2Added");
+                theSession.ApplicationSwitchImmediate("UG_APP_DRAFTING");
 
+                DrawingSheet currentSheet=workPart.DrawingSheets.CurrentDrawingSheet;
+                TitleBlock[] titleBlocks= workPart.DraftingManager.TitleBlocks.ToArray();
+
+                //foreach (var titleBlock in titleBlocks) 
+                //{ 
+                //    if (titleBlock.) {
+                //}
+                EditTitleBlockBuilder editTitleBlockBuilder;
+                editTitleBlockBuilder = workPart.DraftingManager.TitleBlocks.CreateEditTitleBlockBuilder(titleBlocks);
+                editTitleBlockBuilder.SetCellValueForLabel("First Issued", "Hello");
+                editTitleBlockBuilder.SetCellValueForLabel("Drawn By", "me");
+                NXOpen.NXObject nXObject1;
+                nXObject1 = editTitleBlockBuilder.Commit();
+
+                NXOpen.NXObject[] objects1;
+                objects1 = editTitleBlockBuilder.GetCommittedObjects();
+
+                editTitleBlockBuilder.Destroy();
             }
             catch (Exception ex)
             {

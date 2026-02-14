@@ -5,9 +5,9 @@ using System.Text;
 using System.Threading.Tasks;
 using System.IO;
 using NXOpen;
-using NXOpenSetUPCSharp;
+using DraftingPractice;
 
-namespace NXOpenSetUPCSharp
+namespace DraftingPractice
 {
     public enum LogLevel
     {

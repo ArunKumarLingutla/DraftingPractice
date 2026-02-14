@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 
-namespace NXOpenSetUPCSharp
+namespace DraftingPractice
 {
     public class FileManager
     {

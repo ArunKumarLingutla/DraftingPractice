@@ -1,0 +1,4 @@
+[2026-02-14 12:12:53] [Info] ===== NX Logging Started =====
+[2026-02-14 12:12:53] [Debug] User: arunk, NX Version: v12
+[2026-02-14 12:12:53] [Info] Tool initialized with input directory: C:\Users\arunk\source\repos\DraftingPractice\Input
+[2026-02-14 12:12:53] [Info] Output directory set to: C:\Users\arunk\source\repos\DraftingPractice\Output
