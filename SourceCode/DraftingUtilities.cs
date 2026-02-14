@@ -13,7 +13,7 @@ namespace DraftingPractice
             Part displayPart = theSession.Parts.Display;
             string nxDirectory = Environment.GetEnvironmentVariable("UGII_BASE_DIR");
             string templatePath = System.IO.Path.Combine(nxDirectory, "DRAFTING", "templates", "Drawing-A0-Size2D-template.prt");
-            UI.GetUI().NXMessageBox.Show("Template Path", NXMessageBox.DialogType.Information, templatePath);
+            //UI.GetUI().NXMessageBox.Show("Template Path", NXMessageBox.DialogType.Information, templatePath);
             DraftingDrawingSheet nullDrawingSheet = null;
             DraftingDrawingSheetBuilder drawingSheetBuilder = workPart.DraftingDrawingSheets.CreateDraftingDrawingSheetBuilder(nullDrawingSheet);
 
@@ -32,13 +32,15 @@ namespace DraftingPractice
             //draftingDrawingSheet.Open();
             return draftingDrawingSheet;
         }
-        public static void CreateDraftingSheet(string name)
+        public static void CreatingBaseView(string name)
         {
             Session theSession = Session.GetSession();
             Part workPart = theSession.Parts.Work;
             Part displayPart = theSession.Parts.Display;
-            //Get the drafting sheet
-            DrawingSheet draftingSheet = workPart.DraftingDrawingSheets.InsertSheet(name,DrawingSheet.StandardSheetSize.D,1,1, NXOpen.Drawings.DrawingSheet.ProjectionAngleType.FirstAngle);
+            
+            BaseViewBuilder baseViewBuilder = workPart.DraftingViews.CreateBaseViewBuilder(null);
+            baseViewBuilder.Placement.Associative = true;
+            
 
         }
     }
